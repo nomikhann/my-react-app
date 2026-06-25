@@ -1,0 +1,62 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #eef0f7;
+}
+
+.app {
+width: 420px;
+min-height: 500px;
+margin: 20px auto;
+background-color: white;
+box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+background-color: #333;
+padding: 14px;
+text-align: center;
+}
+
+.navbar a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+margin: 0 16px;
+}
+
+.navbar a {
+color: #ffd700;
+}
+
+.page-container {
+padding: 30px;
+}
+
+.page {
+min-height: 350px;
+text-align: center;
+border-radius: 8px;
+padding: 30px;
+}
+
+.home-page {
+background-color: #e0f7fa;
+}
+
+.about-page {
+background-color: #fff3e0;
+}
+
+.contact-page {
+background-color: #f3e5f5;
+}
+
+.page h1 {
+margin-top: 10px;
+}
+
+.page p {
+font-size: 16px;
+line-height: 1.5;
+}

@@ -1,0 +1,12 @@
+.box {
+  list-style: none;
+  padding: 10px;
+  margin: 10px 0;
+  background-color: skyblue;
+  border-radius: 8px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
